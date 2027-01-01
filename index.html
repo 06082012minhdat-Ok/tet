@@ -149,7 +149,7 @@ input[type=checkbox]{width:auto;transform:scale(1.25);margin-right:8px}
 <main>
  <h1>Chúc Mừng Năm Mới</h1>
  <p class="sub" id="yearName">Hành trình lì xì Tết</p>
- <p class="card" id="setup" hidden>⚙️ Chưa cấu hình: mở file bằng trình soạn thảo, điền <b>SUPABASE_URL</b> và <b>SUPABASE_KEY</b> ở đầu phần &lt;script&gt;.</p>
+ <p class="card" id="setup" hidden>⚙️ Chưa cấu hình: mở file bằng trình soạn thảo, điền <b>_URL</b> và <b>_KEY</b> ở đầu phần &lt;script&gt;.</p>
 
  <section id="auth" class="card auth">
   <div class="tabs"><button class="tab on" id="tabIn">Đăng nhập</button><button class="tab" id="tabUp">Đăng kí</button></div>
@@ -172,11 +172,11 @@ input[type=checkbox]{width:auto;transform:scale(1.25);margin-right:8px}
 <div class="modal" id="modal" hidden><div class="card" role="dialog" aria-modal="true"><button class="close" id="x" aria-label="Đóng">✕</button><div id="mbody"></div></div></div>
 <div id="toast" role="status"></div>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/@/supabase-js@2"></script>
 <script>
 /* ====== ĐIỀN THÔNG TIN SUPABASE Ở ĐÂY (chỉ dùng anon/publishable key, KHÔNG dùng service_role) ====== */
-const SUPABASE_URL = 'DAN_PROJECT_URL';
-const SUPABASE_KEY = 'DAN_ANON_KEY';
+const SUPABASE_URL = 'https://pqgsbpngualkpldfzgyb.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_VjG2x0zuTsZOFUgch_roRw_z2eSHfqP';
 /* ====================================================================================================== */
 
 const $ = s => document.querySelector(s);
